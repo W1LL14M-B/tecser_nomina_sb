@@ -20,6 +20,7 @@ public class Empleado {
     private String nombre;
     private String cargo;
     private Double salario;
+    
 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
